@@ -6,3 +6,12 @@ node_modules/
 public/
 .deploy*/
 _multiconfig.yml
+
+# Impeccable runtime artifacts (keep config.json, design.json, and surfaces/ tracked)
+.impeccable/build/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/reference/
+.impeccable/review/
+.impeccable/config.local.json
+.impeccable/surface-brief-body.md

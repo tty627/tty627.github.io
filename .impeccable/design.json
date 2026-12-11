@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T15:40:00.509Z",
+  "title": "Design System: Tianye Tan (tty627.github.io)",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Action Cobalt",
+        "canonical": "oklch(54.6% 0.2152 262.9)",
+        "tonalRamp": [
+          "oklch(18.0% 0.0807 262.9)",
+          "oklch(29.0% 0.1584 262.9)",
+          "oklch(40.0% 0.214 262.9)",
+          "oklch(51.0% 0.2152 262.9)",
+          "oklch(62.0% 0.2152 262.9)",
+          "oklch(74.0% 0.187 262.9)",
+          "oklch(85.0% 0.1181 262.9)",
+          "oklch(96.0% 0.0328 262.9)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Deep Cobalt",
+        "canonical": "oklch(48.8% 0.2172 264.4)",
+        "tonalRamp": [
+          "oklch(18.0% 0.0815 264.4)",
+          "oklch(29.0% 0.1598 264.4)",
+          "oklch(40.0% 0.216 264.4)",
+          "oklch(51.0% 0.2172 264.4)",
+          "oklch(62.0% 0.2172 264.4)",
+          "oklch(74.0% 0.1887 264.4)",
+          "oklch(85.0% 0.1192 264.4)",
+          "oklch(96.0% 0.0331 264.4)"
+        ]
+      },
+      "canvas-white": {
+        "role": "neutral",
+        "displayName": "Pure Paper White",
+        "canonical": "oklch(100.0% 0 0.0)",
+        "tonalRamp": [
+          "oklch(18.0% 0 0.0)",
+          "oklch(29.0% 0 0.0)",
+          "oklch(40.0% 0 0.0)",
+          "oklch(51.0% 0 0.0)",
+          "oklch(62.0% 0 0.0)",
+          "oklch(74.0% 0 0.0)",
+          "oklch(85.0% 0 0.0)",
+          "oklch(96.0% 0 0.0)"
+        ]
+      },
+      "surface-rail": {
+        "role": "neutral",
+        "displayName": "Cool Monograph Gray",
+        "canonical": "oklch(98.2% 0.0017 247.8)",
+        "tonalRamp": [
+          "oklch(18.0% 0.0006 247.8)",
+          "oklch(29.0% 0.0013 247.8)",
+          "oklch(40.0% 0.0017 247.8)",
+          "oklch(51.0% 0.0017 247.8)",
+          "oklch(62.0% 0.0017 247.8)",
+          "oklch(74.0% 0.0015 247.8)",
+          "oklch(85.0% 0.0009 247.8)",
+          "oklch(96.0% 0 247.8)"
+        ]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Deep Slate Ink",
+        "canonical": "oklch(21.0% 0.0318 264.7)",
+        "tonalRamp": [
+          "oklch(18.0% 0.0119 264.7)",
+          "oklch(29.0% 0.0234 264.7)",
+          "oklch(40.0% 0.0316 264.7)",
+          "oklch(51.0% 0.0318 264.7)",
+          "oklch(62.0% 0.0318 264.7)",
+          "oklch(74.0% 0.0276 264.7)",
+          "oklch(85.0% 0.0174 264.7)",
+          "oklch(96.0% 0.0048 264.7)"
+        ]
+      },
+      "ink-body": {
+        "role": "neutral",
+        "displayName": "Charcoal Body Ink",
+        "canonical": "oklch(37.3% 0.0306 259.7)",
+        "tonalRamp": [
+          "oklch(18.0% 0.0115 259.7)",
+          "oklch(29.0% 0.0225 259.7)",
+          "oklch(40.0% 0.0304 259.7)",
+          "oklch(51.0% 0.0306 259.7)",
+          "oklch(62.0% 0.0306 259.7)",
+          "oklch(74.0% 0.0266 259.7)",
+          "oklch(85.0% 0.0168 259.7)",
+          "oklch(96.0% 0.0047 259.7)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate Ink",
+        "canonical": "oklch(44.6% 0.0263 256.8)",
+        "tonalRamp": [
+          "oklch(18.0% 0.0099 256.8)",
+          "oklch(29.0% 0.0194 256.8)",
+          "oklch(40.0% 0.0262 256.8)",
+          "oklch(51.0% 0.0263 256.8)",
+          "oklch(62.0% 0.0263 256.8)",
+          "oklch(74.0% 0.0229 256.8)",
+          "oklch(85.0% 0.0144 256.8)",
+          "oklch(96.0% 0.004 256.8)"
+        ]
+      },
+      "ink-subtle": {
+        "role": "neutral",
+        "displayName": "Quiet Metadata Ink",
+        "canonical": "oklch(46.8% 0.024 257.5)",
+        "tonalRamp": [
+          "oklch(18.0% 0.009 257.5)",
+          "oklch(29.0% 0.0176 257.5)",
+          "oklch(40.0% 0.0238 257.5)",
+          "oklch(51.0% 0.024 257.5)",
+          "oklch(62.0% 0.024 257.5)",
+          "oklch(74.0% 0.0208 257.5)",
+          "oklch(85.0% 0.0132 257.5)",
+          "oklch(96.0% 0.0037 257.5)"
+        ]
+      },
+      "rule-hairline": {
+        "role": "neutral",
+        "displayName": "Structural Hairline",
+        "canonical": "oklch(92.8% 0.0058 264.5)",
+        "tonalRamp": [
+          "oklch(18.0% 0.0022 264.5)",
+          "oklch(29.0% 0.0043 264.5)",
+          "oklch(40.0% 0.0058 264.5)",
+          "oklch(51.0% 0.0058 264.5)",
+          "oklch(62.0% 0.0058 264.5)",
+          "oklch(74.0% 0.0051 264.5)",
+          "oklch(85.0% 0.0032 264.5)",
+          "oklch(96.0% 0.0009 264.5)"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Interactive Hairline",
+        "canonical": "oklch(86.9% 0.0198 252.9)",
+        "tonalRamp": [
+          "oklch(18.0% 0.0074 252.9)",
+          "oklch(29.0% 0.0146 252.9)",
+          "oklch(40.0% 0.0197 252.9)",
+          "oklch(51.0% 0.0198 252.9)",
+          "oklch(62.0% 0.0198 252.9)",
+          "oklch(74.0% 0.0172 252.9)",
+          "oklch(85.0% 0.0109 252.9)",
+          "oklch(96.0% 0.003 252.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Primary identity name in the sticky left rail (h1 on Overview, linked identifier on Projects and About)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Top-level subpage h1 headings (Projects, About) paired with concise 66ch lead introductions."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Experience role headers and featured system names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base reading copy, long-form biographical paragraphs, specification values, and system/experience descriptions."
+      },
+      "label": {
+        "displayName": "Section Label",
+        "purpose": "Uppercase tracked JetBrains Mono h2 section headings (EXPERIENCE, SELECTED SYSTEMS, SKILLS & INTERESTS)."
+      },
+      "mono-data": {
+        "displayName": "Tabular Evidence",
+        "purpose": "JetBrains Mono tabular-numeral data inside bordered evidence cells, experience date spans, and footer copyright."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Primary deceleration curve (--ease-out) for all color shifts, arrow nudges, border darkening, and skip-link reveals."
+      },
+      {
+        "name": "duration-link",
+        "value": "150ms",
+        "purpose": "Color transitions across top route links, rail index links, utility links, inline links, archive CTA, and footer links."
+      },
+      {
+        "name": "duration-micro",
+        "value": "160ms",
+        "purpose": "External arrow SVG diagonal nudge (translate(1.5px, -1.5px)) and keyboard skip-link focus reveal."
+      },
+      {
+        "name": "duration-border",
+        "value": "180ms",
+        "purpose": "Evidence cell and system row border-color transition (#e5e7eb to #cbd5e1) on row hover."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Global prefers-reduced-motion override collapsing all transitions/animations and resetting scroll-behavior to auto."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile-stack",
+        "value": "960px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Top Route Navigation",
+      "kind": "nav",
+      "refersTo": "route-nav-link",
+      "description": "Right-aligned top-level route bar above a 1px structural hairline with Action Cobalt active page state.",
+      "html": "<header class=\"ds-route-bar\"><nav class=\"ds-route-links\" aria-label=\"Primary navigation\"><a href=\"#\" aria-current=\"page\">Overview</a><a href=\"#\">Projects</a><a href=\"#\">About</a></nav></header>",
+      "css": ".ds-route-bar { display: flex; align-items: center; justify-content: flex-end; height: 76px; padding: 0 28px; background: var(--bg, #ffffff); border-bottom: 1px solid var(--rule, #e5e7eb); font-family: var(--sans, \"Asta Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif); } .ds-route-links { display: flex; align-items: center; gap: 32px; } .ds-route-links a { display: inline-flex; align-items: center; min-height: 36px; font-size: 16px; font-weight: 400; color: var(--ink-muted, #4b5563); text-decoration: none; transition: color 150ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-route-links a:hover { color: var(--ink, #111827); } .ds-route-links a[aria-current=\"page\"] { color: var(--accent, #2563eb); font-weight: 500; } .ds-route-links a:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; border-radius: 3px; }"
+    },
+    {
+      "name": "Identity Rail Section Index",
+      "kind": "nav",
+      "refersTo": "rail-index-link",
+      "description": "Vertical scroll-spied section anchor stack seated inside the sticky cool-gray left identity rail.",
+      "html": "<nav class=\"ds-rail-index\" aria-label=\"Page sections\"><a href=\"#experience\" class=\"ds-is-active\" aria-current=\"location\">Experience</a><a href=\"#work\">Selected Systems</a><a href=\"#skills\">Skills &amp; Interests</a></nav>",
+      "css": ".ds-rail-index { display: flex; flex-direction: column; gap: 14px; padding: 20px 24px; background: var(--rail-bg, #f8f9fa); font-family: var(--sans, \"Asta Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif); } .ds-rail-index a { display: inline-flex; align-items: center; width: fit-content; font-size: 16px; line-height: 1.4; color: var(--ink-muted, #4b5563); text-decoration: none; transition: color 150ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-rail-index a:hover { color: var(--ink, #111827); } .ds-rail-index a.ds-is-active, .ds-rail-index a[aria-current=\"location\"] { color: var(--ink, #111827); font-weight: 600; } .ds-rail-index a:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; border-radius: 3px; }"
+    },
+    {
+      "name": "Cobalt External & Inline Link",
+      "kind": "custom",
+      "refersTo": "inline-action-link",
+      "description": "Unboxed Action Cobalt hyperlink with inline 11px–12px stroke SVG arrow that nudges diagonally on hover.",
+      "html": "<div class=\"ds-link-group\"><a class=\"ds-inline-link\" href=\"#\"><span>Repository</span><svg class=\"ds-ext-arrow\" viewBox=\"0 0 12 12\" width=\"11\" height=\"11\" aria-hidden=\"true\"><path d=\"M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a><a class=\"ds-inline-link\" href=\"#\"><span>Claims Ledger</span><svg class=\"ds-ext-arrow\" viewBox=\"0 0 12 12\" width=\"11\" height=\"11\" aria-hidden=\"true\"><path d=\"M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div>",
+      "css": ".ds-link-group { display: flex; flex-wrap: wrap; gap: 16px; font-family: var(--sans, \"Asta Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif); } .ds-inline-link { display: inline-flex; align-items: center; gap: 4px; font-size: 15px; font-weight: 400; color: var(--accent, #2563eb); text-decoration: none; text-underline-offset: 4px; text-decoration-thickness: 1px; transition: color 150ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-inline-link:hover { color: var(--accent-hover, #1d4ed8); text-decoration: underline; } .ds-inline-link:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; border-radius: 3px; } .ds-ext-arrow { display: inline-block; flex-shrink: 0; transition: transform 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-inline-link:hover .ds-ext-arrow { transform: translate(1.5px, -1.5px); }"
+    },
+    {
+      "name": "Tabular Evidence Cell",
+      "kind": "card",
+      "refersTo": "evidence-cell",
+      "description": "Signature cool-gray bordered monospace container presenting stack, measured metrics, and explicit scope boundaries.",
+      "html": "<div class=\"ds-evidence-cell\" aria-label=\"AI Airlock technical stack and benchmark\"><span class=\"ds-evidence-line\">Python · OpenVINO · Context Security</span><span class=\"ds-evidence-line\">Recall@K 0.583 → 0.938 · 12 tasks</span></div>",
+      "css": ".ds-evidence-cell { padding: 18px 20px; border: 1px solid var(--rule, #e5e7eb); border-radius: 8px; background: var(--cell-bg, #f8f9fa); font-family: var(--mono, \"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace); font-size: 14px; font-variant-numeric: tabular-nums; line-height: 1.72; color: var(--ink-body, #374151); transition: border-color 180ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)), background-color 180ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-evidence-cell:hover { border-color: var(--rule-strong, #cbd5e1); } .ds-evidence-line { display: block; }"
+    },
+    {
+      "name": "System Monograph Row",
+      "kind": "card",
+      "refersTo": "system-row",
+      "description": "Asymmetric two-column centered row pairing a constrained project description and cobalt links beside a bordered tabular evidence cell.",
+      "html": "<article class=\"ds-system-row\"><div class=\"ds-system-copy\"><div class=\"ds-system-head\"><h3 class=\"ds-system-title\">Pintos</h3><a class=\"ds-row-link\" href=\"#\"><span>Repository</span><svg class=\"ds-row-arrow\" viewBox=\"0 0 12 12\" width=\"11\" height=\"11\" aria-hidden=\"true\"><path d=\"M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div><p class=\"ds-system-desc\">x86 OS kernel extensible filesystem &amp; VM concurrency</p><div class=\"ds-system-sublinks\"><a class=\"ds-row-link\" href=\"#\"><span>Filesystem Commit</span><svg class=\"ds-row-arrow\" viewBox=\"0 0 12 12\" width=\"11\" height=\"11\" aria-hidden=\"true\"><path d=\"M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a><a class=\"ds-row-link\" href=\"#\"><span>VM Fix Commit</span><svg class=\"ds-row-arrow\" viewBox=\"0 0 12 12\" width=\"11\" height=\"11\" aria-hidden=\"true\"><path d=\"M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div></div><div class=\"ds-row-evidence\"><span class=\"ds-row-line\">C · x86 OS Kernel · 2-Person Project</span><span class=\"ds-row-line\">Extensible FS · Buffer Cache · VM Fix</span></div></article>",
+      "css": ".ds-system-row { display: grid; grid-template-columns: minmax(0, 1fr) 48.8%; gap: 28px; align-items: center; padding: 24px 0; background: var(--bg, #ffffff); border-bottom: 1px solid var(--rule, #e5e7eb); font-family: var(--sans, \"Asta Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif); } .ds-system-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; } .ds-system-title { margin: 0; font-size: 19px; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; color: var(--ink, #111827); } .ds-row-link { display: inline-flex; align-items: center; gap: 4px; font-size: 14.5px; color: var(--accent, #2563eb); text-decoration: none; text-underline-offset: 4px; transition: color 150ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-row-link:hover { color: var(--accent-hover, #1d4ed8); text-decoration: underline; } .ds-row-link:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; border-radius: 3px; } .ds-row-arrow { transition: transform 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-row-link:hover .ds-row-arrow { transform: translate(1.5px, -1.5px); } .ds-system-desc { margin: 8px 0 0; max-width: 39ch; font-size: 15.5px; line-height: 1.52; color: var(--ink-muted, #4b5563); } .ds-system-sublinks { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 10px; } .ds-row-evidence { padding: 18px 20px; border: 1px solid var(--rule, #e5e7eb); border-radius: 8px; background: var(--cell-bg, #f8f9fa); font-family: var(--mono, \"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace); font-size: 14px; font-variant-numeric: tabular-nums; line-height: 1.72; color: var(--ink-body, #374151); transition: border-color 180ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-system-row:hover .ds-row-evidence { border-color: var(--rule-strong, #cbd5e1); } .ds-row-line { display: block; }"
+    },
+    {
+      "name": "Experience Row",
+      "kind": "custom",
+      "refersTo": "experience-row",
+      "description": "Baseline-aligned internship or role header pairing a semibold title with a right-aligned tabular monospace date range.",
+      "html": "<article class=\"ds-exp-item\"><div class=\"ds-exp-head\"><h3 class=\"ds-exp-title\">Pujiang Lab — LLM Evaluation Intern</h3><span class=\"ds-exp-period\">Aug–Sep 2026</span></div><p class=\"ds-exp-summary\">AgentCompass trajectory constraints &amp; independent verifiers; Rubric Pipeline</p></article>",
+      "css": ".ds-exp-item { background: var(--bg, #ffffff); font-family: var(--sans, \"Asta Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif); } .ds-exp-head { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; } .ds-exp-title { margin: 0; font-size: 19px; font-weight: 600; line-height: 1.32; letter-spacing: -0.01em; color: var(--ink, #111827); } .ds-exp-period { flex-shrink: 0; font-family: var(--mono, \"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace); font-size: 15px; font-weight: 400; font-variant-numeric: tabular-nums; color: var(--ink-subtle, #525b68); } .ds-exp-summary { margin: 7px 0 0; max-width: 68ch; font-size: 15.5px; line-height: 1.5; color: var(--ink-muted, #4b5563); }"
+    },
+    {
+      "name": "Key-Value Specification List",
+      "kind": "custom",
+      "refersTo": "spec-row",
+      "description": "Hairline-separated definition list pairing monospace category keys with proportional sans values and inline SVG action links.",
+      "html": "<dl class=\"ds-spec-list\"><div class=\"ds-spec-row\"><dt>Languages</dt><dd>Python, C/C++, TypeScript</dd></div><div class=\"ds-spec-row\"><dt>GitHub</dt><dd><a href=\"#\"><span>github.com/tty627</span><svg class=\"ds-spec-arrow\" viewBox=\"0 0 12 12\" width=\"11\" height=\"11\" aria-hidden=\"true\"><path d=\"M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></dd></div></dl>",
+      "css": ".ds-spec-list { display: flex; flex-direction: column; margin: 0; background: var(--bg, #ffffff); font-family: var(--sans, \"Asta Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif); } .ds-spec-row { display: grid; grid-template-columns: minmax(140px, 26%) minmax(0, 1fr); gap: 12px 28px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--rule, #e5e7eb); } .ds-spec-row:first-child { padding-top: 0; } .ds-spec-row:last-child { border-bottom: 0; padding-bottom: 14px; } .ds-spec-row dt { margin: 0; font-family: var(--mono, \"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace); font-size: 13.5px; font-weight: 500; color: var(--ink-subtle, #525b68); } .ds-spec-row dd { margin: 0; font-size: 15.5px; line-height: 1.55; color: var(--ink-body, #374151); } .ds-spec-row dd a { display: inline-flex; align-items: center; gap: 5px; color: var(--accent, #2563eb); text-decoration: none; text-underline-offset: 4px; transition: color 150ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-spec-row dd a:hover { color: var(--accent-hover, #1d4ed8); text-decoration: underline; } .ds-spec-row dd a:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; border-radius: 3px; } .ds-spec-arrow { flex-shrink: 0; transition: transform 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-spec-row dd a:hover .ds-spec-arrow { transform: translate(1.5px, -1.5px); }"
+    },
+    {
+      "name": "Framed Identity Avatar",
+      "kind": "custom",
+      "refersTo": "avatar-frame",
+      "description": "Square framed personal avatar with a 2px white mat, 1px hairline border, and concentric 10px/7px corner radii.",
+      "html": "<div class=\"ds-avatar-frame\"><svg class=\"ds-avatar-media\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Tianye Tan monogram\"><rect width=\"64\" height=\"64\" fill=\"#111827\"/><path d=\"M14 21h17v4.5h-6.2V45h-4.6V25.5H14V21Zm19 0h17v4.5h-6.2V45h-4.6V25.5H33V21Z\" fill=\"#ffffff\"/></svg></div>",
+      "css": ".ds-avatar-frame { width: 108px; height: 108px; padding: 2px; border: 1px solid var(--rule, #e5e7eb); border-radius: 10px; background: var(--bg, #ffffff); overflow: hidden; } .ds-avatar-media { display: block; width: 100%; height: 100%; border-radius: 7px; }"
+    },
+    {
+      "name": "Keyboard Skip Link",
+      "kind": "button",
+      "refersTo": "skip-link",
+      "description": "High-contrast dark slate keyboard accessibility control revealed on focus at the top-left viewport corner.",
+      "html": "<a class=\"ds-skip-link\" href=\"#main\">Skip to main content</a>",
+      "css": ".ds-skip-link { display: inline-block; padding: 8px 14px; border: 1px solid var(--ink, #111827); border-radius: 4px; background: var(--ink, #111827); color: #ffffff; font-family: var(--sans, \"Asta Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif); font-size: 13px; font-weight: 500; text-decoration: none; transition: transform 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-skip-link:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; border-radius: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Two-Column Engineering Monograph",
+    "overview": "This design system establishes a formal, zero-gimmick technical monograph for Tianye Tan (`谭天晔 / @tty627`). Every primary route (`/`, `/projects/`, `/about/`) shares one quiet structural split: a full-height cool-gray left identity rail containing a sticky inner stack—holding the framed GitHub avatar, affiliation summary, scroll-spied section index, and direct profile links—divided by a continuous `1px` hairline from a pure white evidence column where engineering work leads immediately without a promotional banner.\n\nThe system is intentionally light-mode-only (`color-scheme: light`), high-legibility, and flat. Rather than leaning on SaaS hero gradients, pill badges, drop shadows, or glass blur, it organizes dense engineering claims through harmonized typographic hierarchy, crisp `1px` neutral hairlines, and vertically centered tabular monospace evidence cells seated directly beside each featured system. A matching Hexo Fluid override stylesheet and theme config carry the same neutral palette (`#ffffff`, `#f8f9fa`, `#e5e7eb`), hairline dividers, and self-hosted fonts onto fallback `/404.html` and future `/notes/` routes so the entire static site speaks one visual language.\n\nConfirmed visual rejections include all discarded anime backdrops, art galleries, novelty quote switchers, and easter-egg chrome, alongside generic marketing hero sections, decorative shadows, gradients, raw Unicode link glyphs, icon fonts, and ornamental scroll animations.",
+    "keyCharacteristics": [
+      "Asymmetric two-column monograph shell (`32.59%` full-height cool-gray rail with a `100vh` sticky inner column / `minmax(0, 1fr)` white evidence field) unified across `/`, `/projects/`, and `/about/`.",
+      "Single chromatic accent—Action Cobalt (`#2563eb`)—confined strictly to interactive links, active route state, text selection, and focus outlines.",
+      "Self-hosted variable `Asta Sans` paired with `JetBrains Mono` (`tabular-nums`) across tightly harmonized fluid `clamp()` bands separating narrative prose from dates, section headings, benchmarks, and CI counts.",
+      "Flat, zero-shadow depth architecture relying exclusively on tonal plane separation (`#ffffff` vs. `#f8f9fa`) and `1px` structural hairlines (`#e5e7eb` → `#cbd5e1` on hover).",
+      "Sub-200ms deceleration micro-motion (`150ms–180ms`, `cubic-bezier(0.16, 1, 0.3, 1)`), inline SVG directional arrows everywhere, bottom-aware scroll-spy, full `prefers-reduced-motion: reduce` collapse, and WCAG AA contrast across every ink tier."
+    ],
+    "rules": [
+      {
+        "name": "The Cobalt-For-Action Rule",
+        "body": "Action Cobalt (`#2563eb`) is reserved strictly for clickable links, active top-level route indicators (`aria-current=\"page\"`), text selection, and keyboard focus rings—never for decorative pills, filled banners, or static headings.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Plane Neutral Split Rule",
+        "body": "Separate structural zones by shifting only between Pure Paper White (`#ffffff`) and Cool Monograph Gray (`#f8f9fa`) across a `1px` Structural Hairline (`#e5e7eb`), never via saturated color fills or background gradients.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Evidence Rule",
+        "body": "Use `JetBrains Mono` with `font-variant-numeric: tabular-nums` exclusively for structural metadata and verifiable facts—uppercase `<h2>` section headings, right-aligned date spans, specification keys, benchmark/CI evidence cells, and footer copyright—keeping narrative prose in `Asta Sans`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Constrained Measure Rule",
+        "body": "Cap narrative prose and summaries at `66ch–68ch` (`39ch` in left system descriptions beside evidence cells and `24vw` for desktop rail affiliations, expanding to `56ch` on mobile) so wide viewports never stretch sentences into fatiguing horizontal runs.",
+        "section": "typography"
+      },
+      {
+        "name": "The Asymmetric Monograph Split Rule",
+        "body": "Desktop viewports (`>960px`) hold a full-height `32.59%` cool-gray identity rail (housing a `100vh` sticky inner column) beside a `minmax(0, 1fr)` white evidence column separated by one continuous `1px` hairline, collapsing at `960px` into a single-column document where the rail unsticks and horizontal rules take over.",
+        "section": "layout"
+      },
+      {
+        "name": "The Zero-Shadow Hairline Rule",
+        "body": "Every surface sits flat on a single z-plane with zero `box-shadow`, gradient depth, or backdrop blur; visual separation and hover response come strictly from tonal plane contrast (`#ffffff` vs. `#f8f9fa`) and `1px` hairline deepening (`#e5e7eb` → `#cbd5e1`).",
+        "section": "elevation"
+      },
+      {
+        "name": "The Concentric Corner Rule",
+        "body": "Keep layout planes sharp-edged (`0px`), reserve modest rounding for self-contained insets (`8px` evidence cells, `4px` utility chips/code), and match nested container radii mathematically (`10px` outer frame over a `2px` mat and `1px` border wrapping a `7px` inner image).",
+        "section": "shapes"
+      },
+      {
+        "name": "The Evidence-Beside-Claim Rule",
+        "body": "Every featured system row pairs concise technical scope on the left with a vertically centered, bordered tabular monospace evidence cell on the right (`48.8%` track on desktop), keeping measured benchmarks, CI results, and verification boundaries scannable beside the claim.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do enforce **The Cobalt-For-Action Rule** by restricting `#2563eb` (and `#1d4ed8` on hover) exclusively to links, active route indicators (`aria-current=\"page\"`), text selection, caret, and `2px` `:focus-visible` outlines.",
+      "Do set every benchmark metric, CI count, date span, specification key, and uppercase `<h2>` section heading in self-hosted `JetBrains Mono` with `font-variant-numeric: tabular-nums`.",
+      "Do pair every featured system description (`max-width: 39ch`) beside a vertically centered, bordered Cool Monograph Gray (`#f8f9fa`) Tabular Evidence Cell (`1px solid #e5e7eb`, `8px` radius) that states concrete outcomes alongside explicit scope boundaries.",
+      "Do use inline `11px–12px` stroke SVGs (`stroke-width=\"1.35\"`) for every directional link arrow so hover micro-motion (`translate(1.5px, -1.5px)`, `160ms`) and stroke crispness remain consistent across every route and platform.",
+      "Do preserve the unified two-column monograph shell (`32.59%` full-height rail with sticky inner column / `1fr` white column, stacking cleanly at `max-width: 960px`) across all top-level routes and mirror its tokens (`#ffffff`, `#f8f9fa`, `#e5e7eb`, `#111827`, `#2563eb`) in the Hexo Fluid bridge stylesheet and config.",
+      "Do maintain WCAG AA contrast (`≥4.5:1`) on every ink tier, keep bottom-of-page scroll-spy active for terminal sections, and respect `@media (prefers-reduced-motion: reduce)` by collapsing transitions to `0.01ms` and disabling smooth scrolling."
+    ],
+    "donts": [
+      "Don't add `box-shadow`, glassmorphism (`backdrop-filter`), background gradients, or floating elevated cards—depth belongs exclusively to flat tonal plane contrast (`#ffffff` vs. `#f8f9fa`) and `1px` hairlines (`#e5e7eb` → `#cbd5e1`).",
+      "Don't introduce filled pill buttons, colored tech-stack tag clouds, promotional hero banners, or decorative eyebrow kickers above headings.",
+      "Don't use raw Unicode arrow glyphs (`↗`, `→`), emojis, or external icon font packages in place of the crisp `11px–12px` inline stroke SVG arrow on interactive links.",
+      "Don't reintroduce anime backdrops, decorative illustrations, quote switchers, or easter-egg animations; the framed GitHub avatar is the sole personal raster identifier.",
+      "Don't add dark-mode toggles, secondary saturated accent colors, or page-load entrance animations that break the calm monograph reading cadence.",
+      "Don't place `/notes/` in the primary top navigation bar while zero posts are published, or expose unpublished personal details outside the approved public boundaries."
+    ]
+  }
+}

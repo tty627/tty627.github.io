@@ -1,16 +1,17 @@
 # Site
-title: 谭天晔 · Tianye Tan
+title: Tianye Tan
 subtitle: ""
-description: 谭天晔，上科大 CS 大二，目前在硅基流动开发岗实习，最近痴迷于打 Kaggle，正在努力补齐 AI 时代的基础知识中。
+description: Tianye Tan — Computer Science undergraduate at ShanghaiTech University, Software Engineering Intern at SiliconFlow, previously LLM Evaluation Intern at Pujiang Lab.
 keywords:
   - Tianye Tan
   - 谭天晔
   - SiliconFlow
-  - 硅基流动
+  - Pujiang Lab
+  - LLM Evaluation
   - Kaggle
   - ShanghaiTech
 author: Tianye Tan
-language: zh-CN
+language: en
 timezone: Asia/Shanghai
 
 # URL
@@ -30,6 +31,9 @@ category_dir: categories
 code_dir: downloads/code
 i18n_dir: :lang
 skip_render:
+  - index.html
+  - projects/index.html
+  - about/index.html
 
 # Keep GitHub Pages from running Jekyll over generated assets.
 include:
