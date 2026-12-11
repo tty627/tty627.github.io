@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Public engineering projects, internship artifacts, and coursework repositories by Tianye Tan (tty627).">
+  <meta name="author" content="Tianye Tan">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects · Tianye Tan">
+  <meta property="og:description" content="Public engineering projects, internship artifacts, and coursework repositories by Tianye Tan.">
+  <meta property="og:image" content="https://tty627.github.io/assets/plates/github-avatar.png">
+  <meta property="og:url" content="https://tty627.github.io/projects/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://tty627.github.io/projects/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/avatar.svg">
+  <link rel="stylesheet" href="/css/portfolio.css">
+  <title>Projects · Tianye Tan</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="monograph-shell">
+    <aside class="identity-rail" aria-label="Identity and navigation">
+      <div class="rail-sticky">
+      <div class="avatar-frame">
+        <img
+          src="/assets/plates/github-avatar.png"
+          alt="Tianye Tan GitHub avatar"
+          width="424"
+          height="424"
+        >
+      </div>
+
+      <p class="rail-name"><a href="/">Tianye Tan</a></p>
+      <p class="rail-handle">谭天晔 · @tty627</p>
+
+      <ul class="rail-affiliations">
+        <li>B.S. Computer Science, ShanghaiTech University</li>
+        <li>Software Engineering Intern, SiliconFlow</li>
+        <li>Previously LLM Evaluation Intern, Pujiang Lab</li>
+        <li>Kaggle · LLM/Agent Eval &amp; Systems</li>
+      </ul>
+
+      <hr class="rail-rule">
+
+      <nav class="rail-index" aria-label="Project categories">
+        <a href="#featured" class="is-active" aria-current="location">Featured Systems</a>
+        <a href="#internship">Pujiang Lab Internship</a>
+        <a href="#exploration">Engineering &amp; Exploration</a>
+        <a href="#coursework">Coursework &amp; Site</a>
+      </nav>
+
+      <nav class="rail-links" aria-label="External profiles and contact">
+        <a href="/files/tianye-tan-resume.pdf" target="_blank" rel="noopener">
+          <span>Resume PDF (ZH)</span>
+          <svg class="ext-arrow" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://github.com/tty627" target="_blank" rel="noopener">
+          <span>GitHub</span>
+          <svg class="ext-arrow" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="mailto:ttyinzg@gmail.com">ttyinzg@gmail.com</a>
+      </nav>
+      </div>
+    </aside>
+
+    <main class="monograph-main" id="main">
+      <header class="route-bar">
+        <nav class="route-links" aria-label="Primary navigation" style="display:contents">
+          <a href="/">Overview</a>
+          <a href="/projects/" aria-current="page">Projects</a>
+          <a href="/about/">About</a>
+        </nav>
+      </header>
+
+      <header class="page-lead">
+        <h1 class="page-title">Projects</h1>
+        <p class="page-intro">Public engineering systems, prior internship deliverables, exploratory tooling, and coursework repositories—each documented with explicit verification boundaries and contribution scope.</p>
+      </header>
+
+      <section class="doc-section" id="featured" aria-labelledby="featured-heading">
+        <h2 class="section-label" id="featured-heading">FEATURED SYSTEMS</h2>
+        <div class="system-list">
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">AI Airlock</h3>
+                <a class="inline-link" href="https://github.com/tty627/ai-airlock" target="_blank" rel="noopener">
+                  <span>Repository</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="inline-link" href="https://github.com/tty627/ai-airlock/blob/main/docs/claims-ledger.md" target="_blank" rel="noopener">
+                  <span>Claims Ledger</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <p class="system-desc">Local context-security gateway for AI agents: detects, transforms, and isolates sensitive data and prompt injection before OpenVINO reranking into provenance-tracked, budget-bounded Safe Context Capsules. Verification excludes live agent host end-to-end acceptance.</p>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">Python · OpenVINO · 2026.08</span>
+              <span class="evidence-line">Recall@K 0.583 → 0.938 · 12 frozen tasks</span>
+            </div>
+          </article>
+
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">Octopus</h3>
+                <a class="inline-link" href="https://github.com/tty627/octopus" target="_blank" rel="noopener">
+                  <span>Repository</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="inline-link" href="https://github.com/tty627/octopus/releases" target="_blank" rel="noopener">
+                  <span>Releases</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <p class="system-desc">Windows local research retrieval and evidence workbench built on SQLite FTS5. Supports PDF, Office, image, and ZIP archives with incremental sync, page/paragraph/table/cell grounding, staleness re-check, and citation export while keeping original sources read-only.</p>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">Windows · SQLite FTS5 · 2026</span>
+              <span class="evidence-line">2nd ShanghaiTech AI Innovation Award</span>
+            </div>
+          </article>
+
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">DeepSeek Harness Plugins</h3>
+              </div>
+              <p class="system-desc">Extends DeepSeek Harness with sub-session branching from completed intermediate events, fixed blank rendering for unclaimed replacement events and Session.append ignorable writes, and a dockable/floating TrajectoryView workspace panel with per-session layout persistence.</p>
+              <div class="system-sublinks">
+                <a class="inline-link" href="https://github.com/tty627/dsh-trajectory-control" target="_blank" rel="noopener">
+                  <span>Branch Control</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="inline-link" href="https://github.com/tty627/trajectory-workspace-plugin" target="_blank" rel="noopener">
+                  <span>Workspace Panel</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">TypeScript · 2026.08</span>
+              <span class="evidence-line">Trajectory Branching &amp; Workspace UI</span>
+            </div>
+          </article>
+
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">LLM Model Audit Toolkit</h3>
+              </div>
+              <p class="system-desc">TypeScript CLI and FastAPI batch workbench built around single-token behavioral distribution comparisons (detector forked from ToseaAI). Freezes three-round reference snapshots, computes Jensen-Shannon Divergence and bootstrap 95% CIs, and explicitly scopes outputs as uncalibrated exploratory evidence.</p>
+              <div class="system-sublinks">
+                <a class="inline-link" href="https://github.com/tty627/llm-relay-auditor" target="_blank" rel="noopener">
+                  <span>Relay Auditor</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="inline-link" href="https://github.com/tty627/llm-fingerprint-detector" target="_blank" rel="noopener">
+                  <span>Detector (Fork)</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">TypeScript · FastAPI · 2026.08–09</span>
+              <span class="evidence-line">JSD &amp; Bootstrap 95% CI · Exploratory</span>
+            </div>
+          </article>
+
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">Pintos</h3>
+                <a class="inline-link" href="https://github.com/tty627/pintos" target="_blank" rel="noopener">
+                  <span>Repository</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <p class="system-desc">Two-person x86 instructional OS kernel covering priority scheduling with nested donation, syscalls and exec/wait synchronization, demand paging/swap/mmap with Clock replacement and frame pinning, plus multi-level extensible files, subdirectories, and a 64-sector buffer cache.</p>
+              <div class="system-sublinks">
+                <a class="inline-link" href="https://github.com/tty627/pintos/commit/160e9eacb1f138a267f92f0e209e7edd562af51d" target="_blank" rel="noopener">
+                  <span>Filesystem Implementation</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="inline-link" href="https://github.com/tty627/pintos/commit/60a6837b018a3930d0c9cb6d4c371faa70d52d16" target="_blank" rel="noopener">
+                  <span>VM Concurrency Fix</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">C · x86 OS Kernel · 2026</span>
+              <span class="evidence-line">2-Person Course Project · FS &amp; VM</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="doc-section" id="internship" aria-labelledby="internship-heading">
+        <h2 class="section-label" id="internship-heading">PUJIANG LAB INTERNSHIP</h2>
+        <p class="section-note">LLM Evaluation Intern · Aug–Sep 2026 · Public methodology and open workflow artifacts.</p>
+        <div class="system-list">
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">Rubric Pipeline</h3>
+                <a class="inline-link" href="https://github.com/tty627/rubrics" target="_blank" rel="noopener">
+                  <span>Public Workflow</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <p class="system-desc">Staged zero-start rubric generation and evaluation pipeline isolating rubric freeze from candidate responses, separating generation, diagnosis, grading, and solving roles with cross-model checks and traceable JSONL/XLSX/manifest exports.</p>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">LLM Evaluation · Rubrics</span>
+              <span class="evidence-line">Frozen Evaluation &amp; Audit Manifests</span>
+            </div>
+          </article>
+
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">AgentCompass Instruction-Following Eval</h3>
+              </div>
+              <p class="system-desc">Injected against-prior trajectory constraints into Terminal-Bench 2.1 Verified tasks, benchmarked GLM-5.2 and internal models to select discriminating constraints, and wrote independent behavior/state verifiers avoiding brittle command matching.</p>
+              <div class="system-sublinks">
+                <a class="inline-link" href="/about/#experience">
+                  <span>Methodology</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2.5 6h7M6.5 3l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">AgentCompass · Terminal-Bench 2.1</span>
+              <span class="evidence-line">Behavior &amp; State Verifiers</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="doc-section" id="exploration" aria-labelledby="exploration-heading">
+        <h2 class="section-label" id="exploration-heading">ENGINEERING &amp; EXPLORATION</h2>
+        <div class="system-list">
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">BeforeTibo</h3>
+                <a class="inline-link" href="https://github.com/tty627/BeforeTibo" target="_blank" rel="noopener">
+                  <span>Repository</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <p class="system-desc">Experimental orchestration prototype pairing task execution with independent acceptance verification (Alpha).</p>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">Agent Orchestration · Alpha</span>
+            </div>
+          </article>
+
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">MatchUs</h3>
+                <a class="inline-link" href="https://github.com/tty627/MatchUs" target="_blank" rel="noopener">
+                  <span>Repository</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <p class="system-desc">Full-stack prototype for campus events and ad-hoc team formation with email registration, check-in, group chat, and peer reviews.</p>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">Full-Stack Prototype</span>
+            </div>
+          </article>
+
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">crypto-quant</h3>
+                <a class="inline-link" href="https://github.com/tty627/crypto-quant" target="_blank" rel="noopener">
+                  <span>Repository</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <p class="system-desc">Python perpetual-futures backtesting harness implementing Donchian breakout strategies and systematic parameter search.</p>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">Python · Quantitative Backtesting</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="doc-section" id="coursework" aria-labelledby="coursework-heading">
+        <h2 class="section-label" id="coursework-heading">COURSEWORK &amp; SITE</h2>
+        <div class="system-list">
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">CS100 Tank</h3>
+                <a class="inline-link" href="https://github.com/tty627/CS100-Tank" target="_blank" rel="noopener">
+                  <span>Repository</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <p class="system-desc">Terminal tank game written in C with ANSI rendering, procedural map generation, and enemy pathing.</p>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">C · ANSI Terminal · CS100</span>
+            </div>
+          </article>
+
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">CS100 Zombie</h3>
+                <a class="inline-link" href="https://github.com/tty627/cs100-hw8-zombie" target="_blank" rel="noopener">
+                  <span>Repository</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <p class="system-desc">Reversed-role coursework extension over a PvZ game framework deploying zombies against plant defenses.</p>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">C++ · Coursework · CS100</span>
+            </div>
+          </article>
+
+          <article class="system-row">
+            <div class="system-copy">
+              <div class="system-head">
+                <h3 class="system-title">tty627.github.io</h3>
+                <a class="inline-link" href="https://github.com/tty627/tty627.github.io" target="_blank" rel="noopener">
+                  <span>Repository</span>
+                  <svg class="ext-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.2 8.8L8.8 3.2M4.4 3.2H8.8V7.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <p class="system-desc">Source for this site: static monograph pages built with Hexo 8, automated link verification, and GitHub Actions deployment.</p>
+            </div>
+            <div class="evidence-cell">
+              <span class="evidence-line">HTML/CSS · Hexo 8 · GitHub Actions</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="monograph-footer">
+        <p>© 2026 Tianye Tan</p>
+        <nav class="footer-nav" aria-label="Footer links">
+          <a href="/">Overview</a>
+          <a href="/about/">About</a>
+          <a href="/files/tianye-tan-resume.pdf" target="_blank" rel="noopener">Resume PDF (ZH)</a>
+          <a href="https://github.com/tty627" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:ttyinzg@gmail.com">Gmail</a>
+          <a href="mailto:tanty2025@shanghaitech.edu.cn">ShanghaiTech Email</a>
+        </nav>
+      </footer>
+    </main>
+  </div>
+
+  <script src="/js/portfolio.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+@font-face {
+  font-family: "Asta Sans";
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("../fonts/asta-sans-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("../fonts/jetbrains-mono-latin.woff2") format("woff2");
+}
+
+:root {
+  --tty-bg: #ffffff;
+  --tty-rail: #f8f9fa;
+  --tty-ink: #111827;
+  --tty-muted: #4b5563;
+  --tty-accent: #2563eb;
+  --tty-rule: #e5e7eb;
+}
+
+html,
+body {
+  background: var(--tty-bg);
+  color: var(--tty-ink);
+  font-family: "Asta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--tty-accent);
+  color: #ffffff;
+}
+
+.header-inner {
+  min-height: 140px;
+  background: var(--tty-rail) !important;
+  border-bottom: 1px solid var(--tty-rule);
+}
+
+#banner,
+.banner {
+  background: var(--tty-rail) !important;
+  background-image: none !important;
+}
+
+#banner .mask {
+  background: transparent !important;
+}
+
+.navbar,
+.navbar.top-nav-collapse,
+.navbar.navbar-col-show {
+  min-height: 64px;
+  border-bottom: 1px solid var(--tty-rule);
+  background: var(--tty-rail) !important;
+  box-shadow: none;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-item .nav-link {
+  color: var(--tty-ink);
+}
+
+.navbar .nav-item .nav-link:hover,
+.navbar .nav-item .nav-link:focus,
+.navbar .nav-item .nav-link[aria-current="page"] {
+  color: var(--tty-accent);
+}
+
+#subtitle {
+  color: var(--tty-ink);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+#board {
+  margin-top: 2rem;
+  margin-bottom: 2.5rem;
+  padding: 2rem 1.5rem;
+  border: 1px solid var(--tty-rule);
+  border-radius: 8px;
+  background: var(--tty-bg);
+  box-shadow: none;
+}
+
+.markdown-body code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: var(--tty-rail);
+  border: 1px solid var(--tty-rule);
+  border-radius: 4px;
+  padding: 0.12em 0.4em;
+}
+
+.footer-inner {
+  padding-block: 1.75rem 2.25rem;
+  border-top: 1px solid var(--tty-rule);
+  color: var(--tty-muted);
+  font-size: 0.85rem;
+}
+
+.fluid-footer-shell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+}
+
+.fluid-footer-shell nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.fluid-footer-shell a {
+  color: var(--tty-muted);
+}
+
+.fluid-footer-shell a:hover {
+  color: var(--tty-accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.fluid-skip-link {
+  position: fixed;
+  z-index: 2000;
+  top: 12px;
+  left: 12px;
+  padding: 8px 14px;
+  border-radius: 4px;
+  background: var(--tty-ink);
+  color: #ffffff;
+  font-weight: 500;
+  transform: translateY(-160%);
+  transition: transform 160ms ease;
+}
+
+.fluid-skip-link:focus {
+  transform: translateY(0);
+}
+
+.fluid-sr-only {
+  position: absolute !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  clip: rect(0 0 0 0) !important;
+  white-space: nowrap !important;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--tty-accent);
+  outline-offset: 3px;
+}
